@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ServerAutoloader",
+  "name": "LiFx Server Framework",
+  "version": "4.3.0",
+  "kind": "framework",
+  "description": "The LiFx server-side mod framework for Life is Feudal: Your Own: loads mods from mods/, provides lifecycle and gameplay hooks, and registers custom object types and recipes in the game database. Installed as art.zip in the server root (not extracted). Includes LiF-x/ServerUtility.",
+  "authors": [
+    "Christophe Roblin"
+  ],
+  "license": "GPL-3.0-only",
+  "source": {
+    "repo": "LiF-x/ServerAutoloader"
+  },
+  "provides": [
+    "LiF-x/ServerUtility"
+  ],
+  "artifact": {
+    "release": "v4.3.0",
+    "asset": "art.zip",
+    "dest": "art.zip"
+  }
+}
